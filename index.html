@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador de API: Rick & Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Explorador de API: Rick & Morty</h1>
+        <p>
+            Este exemplo demonstra como o Frontend (o nosso ecrã) comunica com um Servidor externo 
+            (a API) para ir buscar dados ricos, incluindo imagens e propriedades dinâmicas.
+        </p>
+    </header>
+
+    <main class="container">
+        <section class="request-box">
+            <h2>Passo 1: Fazer o Pedido (Request)</h2>
+            <p>
+                Clique no botão abaixo para enviar um pedido HTTP GET para o Endpoint: 
+                <span class="endpoint-highlight">https://rickandmortyapi.com/api/character</span>
+            </p>
+            
+            <button id="btnBuscar" class="btn-primary">
+                <svg class="icon-download" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                </svg>
+                Carregar Personagens da API
+            </button>
+        </section>
+
+        <div id="containerPersonagens" class="cards-grid">
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
